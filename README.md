@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=<img width="800" height="200" alt="1796881709405" src="https://github.com/user-attachments/assets/b90e9027-be03-4a73-9612-ce5d0b7e40e8"
+  <img src="./cover%20image.png" alt="Utkarsh Deore — Backend Systems, Applied AI, FinTech" width="100%" />
 </p>
 
 <p align="center">
@@ -69,10 +69,3 @@ Second-year B.E. Computer Science Engineering student at **MAEER's MIT Thane (Un
 - **Idea Submission Shortlist** — SBI Hackathon @ Global Fintech Fest (GFF) 2026 (*GrowthLoop AI*).
 - **Certifications:** 4x Oracle OCI & Generative AI Certified · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%).
 - **Leadership:** Google Student Ambassador 2026 (GID: 3536) · Treasurer (Finance & Admin), E-Cell MIT Thane (co-organized *Eureka! 2026* with E-Cell IIT Bombay).
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UtkarshDeore7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=A78BFA&text_color=E2E8F0" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UtkarshDeore7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E2E8F0" height="150" alt="Top Languages" />
-</p>
