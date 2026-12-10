@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Utkarsh Deore — Backend Systems, Applied AI, FinTech" width="100%" />
+  <img src=<img width="800" height="200" alt="1796881709405" src="https://github.com/user-attachments/assets/b90e9027-be03-4a73-9612-ce5d0b7e40e8"
 </p>
 
 <p align="center">
