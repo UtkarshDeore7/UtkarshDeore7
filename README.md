@@ -15,7 +15,7 @@
 </p>
 
 ### About
-Second-year B.E. Computer Science Engineering student at **MAEER's MIT Thane (University of Mumbai)** focused on **low-latency backend systems, grounded AI agents, and FinTech data workflows**. Ex-AI Intern at **Infosys Springboard**, **Google Student Ambassador '26**, and **Treasurer (Finance & Admin) at E-Cell MIT Thane**.
+Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** building **low-latency backend APIs, document-grounded AI agents, and FinTech data workflows**. Open to **Software Engineering, Applied AI, and FinTech internships**.
 
 ---
 
