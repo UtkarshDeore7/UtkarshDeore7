@@ -24,7 +24,6 @@ Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** bui
 | Project | Tech Stack | Engineering Highlights |
 | :--- | :--- | :--- |
 | **[SignLingo AI](https://github.com/UtkarshDeore7/Sign-Language-Learning-Assessment-Platform)** *(Infosys Springboard Cohort 7.0)* | FastAPI · React · MySQL · OpenCV · MediaPipe · Docker · Nginx | Real-time ASL evaluation platform achieving 38 ms P95 WebSocket latency, 80%+ auto-advance CV pipeline, JWT/OAuth2 RBAC, ReportLab PDF certs, and 15/15 E2E tests. |
-| **Navigator AI Agent** *(Google Skills Arcade Build-a-thon)* | Python · Flask · Vertex AI (Gemini) · Docker · Cloud Run | Live document-grounded chatbot enforcing strict single-source answers; deployed on Cloud Run with least-privilege IAM, request rate limiting, and usage cost caps. |
 | **[CanteenFlow](https://github.com/UtkarshDeore7/Team-CodeBite-CanteenFlow)** | Python · Flask Blueprints · MySQL · AJAX · Web Speech API | Campus pre-ordering & live queue analytics platform with order concurrency caps for kitchen throughput control and automated CSV financial reconciliation reports. |
 | **[Automated Email Sender](https://github.com/UtkarshDeore7/Automated-Email-Sender)** *(Vaidsys Technologies)* | Python · `smtplib` · `email.mime` | Fault-tolerant bulk email dispatcher with MIME personalization, scheduled dispatch, SMTP/TLS transport, and structured exception handling. |
 
@@ -62,10 +61,10 @@ Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** bui
 
 ---
 
-### Achievements & Credentials
+## Achievements & Credentials
 
-- **Google Cloud Arcade 2026 — Arcade Legend Tier:** Ranked **#33 (Top 3%)** · 142 Arcade Points · 41 Games · 143 Skill Badges · 323 hands-on labs.
+- **Google Cloud Arcade 2026 — Arcade Legend Tier:** Ranked **#33** (Top 3%) · 142 Arcade Points · 41 Games · 143 Skill Badges · 323 hands-on labs; deployed the document-grounded **Navigator AI Agent** (Flask · Vertex AI Gemini · Docker · Cloud Run) with IAM & cost controls during the Arcade Build-a-thon.
 - **1st Place (Winner), Rapid Research** — Engineers' Day 2026 (MIT Tech Kernel, E-Cell MIT Thane & IIC).
 - **Idea Submission Shortlist** — SBI Hackathon @ Global Fintech Fest (GFF) 2026 (*GrowthLoop AI*).
 - **Certifications:** 4x Oracle OCI & Generative AI Certified · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%).
-- **Leadership:** Google Student Ambassador 2026 (GID: 3536) · Treasurer (Finance & Admin), E-Cell MIT Thane (co-organized *Eureka! 2026* with E-Cell IIT Bombay).
+  
