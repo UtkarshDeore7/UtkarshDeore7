@@ -67,4 +67,7 @@ Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** bui
 - **1st Place (Winner), Rapid Research** — Engineers' Day 2026 (MIT Tech Kernel, E-Cell MIT Thane & IIC).
 - **Idea Submission Shortlist** — SBI Hackathon @ Global Fintech Fest (GFF) 2026 (*GrowthLoop AI*).
 - **Certifications:** 4x Oracle OCI & Generative AI Certified · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%).
-  
+
+---
+
+- **Leadership:** Google Student Ambassador 2026 (GID: 3536) · Treasurer (Finance & Admin), E-Cell MIT Thane (co-organized *Eureka! 2026* with E-Cell IIT Bombay).
