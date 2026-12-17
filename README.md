@@ -63,7 +63,7 @@ Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** bui
 
 ## Achievements & Credentials
 
-- **Google Cloud Arcade 2026 — Arcade Legend Tier:** Ranked **#33** (Top 3%) · 142 Arcade Points · 41 Games · 143 Skill Badges · 323 hands-on labs; deployed the document-grounded **Navigator AI Agent** (Flask · Vertex AI Gemini · Docker · Cloud Run) with IAM & cost controls during the Arcade Build-a-thon.
+- **Google Cloud Arcade 2026 — Arcade Legend Tier** (`148 pts`): 47 Arcade Games · 98 Arcade Skill Badges (170 total badges) · 475 hands-on labs across Vertex AI, Cloud Run, GKE, BigQuery, AlloyDB, and Terraform — [Public Profile](https://www.skills.google/public_profiles/60bbfdc3-de07-44e8-95df-9ef2ba0bf3bd) **Navigator AI Agent** (Flask · Vertex AI Gemini · Docker · Cloud Run) with IAM & cost controls during the Arcade Build-a-thon.
 - **1st Place (Winner), Rapid Research** — Engineers' Day 2026 (MIT Tech Kernel, E-Cell MIT Thane & IIC).
 - **Idea Submission Shortlist** — SBI Hackathon @ Global Fintech Fest (GFF) 2026 (*GrowthLoop AI*).
 - **Certifications:** 4x Oracle OCI & Generative AI Certified · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%).
