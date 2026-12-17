@@ -67,7 +67,7 @@ Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** bui
 - **Navigator AI Agent** *(Arcade Build-a-thon)*: Document-grounded chatbot (`Flask · Vertex AI Gemini · Docker · Cloud Run`) with least-privilege IAM, request rate limiting, and usage cost caps.
 - **1st Place (Winner), Rapid Research** — Engineers' Day 2026 (MIT Tech Kernel, E-Cell MIT Thane & IIC).
 - **Idea Submission Shortlist** — SBI Hackathon @ Global Fintech Fest (GFF) 2026 (*GrowthLoop AI*).
-- **Certifications:** 4x Oracle OCI & Generative AI Certified · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%).
+- **Certifications:** 5x Oracle Certified (OCI, Generative AI & Agentic AI) · McKinsey.org Forward Program · Tata GenAI Powered Data Analytics (Forage, 100%) · NPTEL Soft Skill Development (IIT Kharagpur, Elite + Silver, 75%). 
 
 ---
 
