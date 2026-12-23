@@ -15,7 +15,7 @@
 </p>
 
 ### About
-Second-year B.E. CSE student at **MAEER's MIT Thane (University of Mumbai)** building **low-latency backend APIs, explainable ML & FinTech systems, and document-grounded AI agents**. Open to **Software Engineering, Applied AI, and FinTech internships**.
+Second-year B.E. CSE student at **MAEER's MIT Thane, Mumbai (University of Mumbai)** building **low-latency backend APIs, explainable ML & FinTech systems, and document-grounded AI agents**. Open to **Software Engineering, Applied AI, and FinTech internships**.
 
 ---
 
